@@ -178,10 +178,68 @@
     return wrap;
   }
 
+  const ITALIAN_MONTHS = {
+    gen: 0,
+    gennaio: 0,
+    feb: 1,
+    febbraio: 1,
+    mar: 2,
+    marzo: 2,
+    apr: 3,
+    aprile: 3,
+    mag: 4,
+    maggio: 4,
+    giu: 5,
+    giugno: 5,
+    lug: 6,
+    luglio: 6,
+    ago: 7,
+    agosto: 7,
+    set: 8,
+    settembre: 8,
+    ott: 9,
+    ottobre: 9,
+    nov: 10,
+    novembre: 10,
+    dic: 11,
+    dicembre: 11
+  };
+
+  function parseNewsDate(dateStr) {
+    if (typeof dateStr !== "string") return 0;
+    const trimmed = dateStr.trim();
+    if (!trimmed) return 0;
+
+    // Support ISO YYYY-MM-DD
+    const isoMatch = /^(\d{4})-(\d{1,2})-(\d{1,2})$/.exec(trimmed);
+    if (isoMatch) {
+      return Date.UTC(Number(isoMatch[1]), Number(isoMatch[2]) - 1, Number(isoMatch[3]));
+    }
+
+    // Support "DD MMM YYYY" (e.g. "18 DIC 2026")
+    const parts = trimmed.split(/\s+/);
+    if (parts.length === 3) {
+      const day = Number(parts[0]);
+      const month = ITALIAN_MONTHS[parts[1].toLowerCase()];
+      const year = Number(parts[2]);
+      if (Number.isFinite(day) && month !== undefined && Number.isFinite(year)) {
+        return Date.UTC(year, month, day);
+      }
+    }
+
+    const parsed = Date.parse(trimmed);
+    return Number.isNaN(parsed) ? 0 : parsed;
+  }
+
+  function getSortedNews() {
+    const items = Array.isArray(data.news) ? data.news : [];
+    return items.slice().sort((a, b) => parseNewsDate(b.date) - parseNewsDate(a.date));
+  }
+
   function renderNews() {
     const container = document.getElementById("news-list");
     const countEl = document.getElementById("news-count");
-    const items = Array.isArray(data.news) ? data.news : [];
+    const items = getSortedNews();
 
     if (countEl) {
       countEl.textContent = padTwo(items.length);
@@ -746,7 +804,7 @@
 
     lastNewsTriggerEl = triggerEl || document.activeElement;
 
-    const items = Array.isArray(data.news) ? data.news : [];
+    const items = getSortedNews();
     const countEl = document.getElementById("news-modal-count");
     const bodyEl = document.getElementById("news-modal-body");
 

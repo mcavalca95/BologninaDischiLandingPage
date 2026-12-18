@@ -49,10 +49,24 @@ window.SITE_DATA = {
 
   news: [
     {
+      id: "news-2026-12-18",
+      category: "NUOVA USCITA",
+      date: "18 DIC 2026",
+      image: "./assets/news/2026-12-18.webp",
+      title: "RAIN – SPACEPIRATES 2026 (NUOVO EP)",
+      text: [
+        "A dieci anni da “Spacepirates” (2016), i RAIN tornano il 18 dicembre 2026 con il nuovo EP “SPACEPIRATES 2026”: quattro brani storici dell’album originale — Spacepirates 2026, Cops 2026, Blackford 2026 e Hellfire 2026 — completamente reincisi con la produzione di Giuseppe “Dualized” Bassi per un sound hard’n’heavy contemporaneo.",
+        "L’EP corona un 2026 scandito dai quattro singoli e da importanti appuntamenti live come l’AMA Music Festival (con Scorpions e Saxon) e il successo del Dirty Rain Fest – Act III all’Alchemica Music Club di Bologna insieme alle Dirty Dianas. Dieci anni dopo, stessi pirati, nuova potenza di fuoco."
+      ],
+      links: [
+        { label: "Ascolta qui", url: "https://mgmreleases.com/spacepirates-2026" }
+      ]
+    },
+    {
       id: "news-1",
       category: "NUOVA USCITA",
       date: "05 SET 2025",
-      image: "./assets/news/1.webp",
+      image: "./assets/news/2025-09-05.webp",
       title: "MAGENTA#9 - GELATI (COVER SKIANTOS)",
       text: [
         "\"Gelati\" è il nuovo singolo dei Ceffi Della Bolognina, una fresca, moderna e graffiante reinterpretazione del brano omonimo degli Skiantos. L'opera racchiude l'essenza demenziale e irruente della band punk originale, ma viene vestita dello stile rock moderno dei Magenta#9.",
@@ -67,7 +81,7 @@ window.SITE_DATA = {
       id: "news-2",
       category: "NUOVA USCITA",
       date: "30 MAG 2025",
-      image: "./assets/news/2.webp",
+      image: "./assets/news/2025-05-30.webp",
       title: "MAGENTA#9 - NOTTE BRAVA",
       text: [
         "Dal 30 Maggio 2025 i Magenta#9 sono lieti di regalarvi il pezzo più irriverente della loro discografia. Passate una notte indimenticabile insieme a loro!"
@@ -80,7 +94,7 @@ window.SITE_DATA = {
       id: "news-3",
       category: "NUOVA USCITA",
       date: "12 LUG 2024",
-      image: "./assets/news/3.webp",
+      image: "./assets/news/2024-07-12.webp",
       title: "REMIX DE IL CIELO IN UNA STANZA FT. GINO PAOLI",
       text: [
         "Il 12 Luglio 2024 i Magenta#9 pubblicheranno il Remix de “Il Cielo in una Stanza”, cover dell’omonimo brano di Gino Paoli estratta dal primo album della band bolognese. Il brano è stato remixato da Steve Tosi e Max Magnani, e vede la partecipazione straordinaria di Gino Paoli come featuring ufficiale del singolo.",
@@ -95,7 +109,7 @@ window.SITE_DATA = {
       id: "news-4",
       category: "VIDEO",
       date: "19 APR 2024",
-      image: "./assets/news/4.webp",
+      image: "./assets/news/2024-04-19.webp",
       title: "\"CEFFI DELLA BOLOGNINA\" IL NUOVO VIDEO DEI MAGENTA#9",
       text: [
         "Fuori dal 19 Aprile 2024 “Ceffi della Bolognina” il nuovo video dei Magenta#9, girato da Patrizia Cogliati e realizzato con il sostegno di R.A.S.I. Rete Artisti Spettacolo per l’Innovazione nelle strade della Bolognina! Il video è una parodia del cult movie “The Warriors”, uscito nelle sale cinematografiche italiane nel 1979 con il nome di “Guerrieri Della Notte”.",
@@ -111,7 +125,7 @@ window.SITE_DATA = {
       id: "news-5",
       category: "NUOVA USCITA",
       date: "07 LUG 2023",
-      image: "./assets/news/5.webp",
+      image: "./assets/news/2023-07-07.webp",
       title: "\"ROCKIN'N'ROLLIN\" COVER DEI \"THE INCREDIBILE BORGO BAND\"",
       text: [
         "In uscita venerdì 7 Luglio 2023 per Bolognina Dischi la coveraccia della mitica “Rockin’n’Rollin’” (1983) di Scialpi in versione 2023 (40-esimo anniversario) calata con ignoranza nella realtà paesana di un piccolo borgo medioevale emiliano ai confini con la Romagna: Castel San Pietro Terme. Suonata dalla “The Incredibile Borgo Band” composta per l’occasione da Marco Negroni (ex Primadonna voce), Alessio AMOS Amorati (Magenta#9 - RAIN cori e chitarra), Emanuele Pieroni (chitarra), Andrea KAPPA Martelli (Acoustic Rock Jam, The Flood, ARJ basso), Bonimba (tastiere), Franz Brini (batteria), Davide ed Emanuela Tonioni (cori) arrangiata e prodotta da Giuseppe Bassi. Registrata al Fear Studio da Gabriele Ravaglia. Mix e master di Giuseppe Bassi. La canzone sarà l’inno della manifestazione musicale “ROCK IN BORGO” che si terrà il 5 Settembre proprio nel Borgo di Castel San Pietro Terme in concomitanza con i festeggiamenti per la Carrera e per il Settembre Castellano."
@@ -124,7 +138,7 @@ window.SITE_DATA = {
       id: "news-6",
       category: "NUOVA USCITA",
       date: "12 GEN 2023",
-      image: "./assets/news/6.webp",
+      image: "./assets/news/2023-01-12.webp",
       title: "\"QUESTO SONO IO\" IL QUARTO SINGOLO DEI CEFFI DELLA BOLOGNINA",
       text: [
         "Il 12 gennaio 2023 la band bolognese Magenta#9 pubblicherà il quarto singolo \"Questo sono io\", in occasione del loro concerto al Bravo Caffé di Bologna. Il singolo è corredato dal video presentato alle 12:00 dello stesso giorno in premiere su Youtube."
@@ -137,7 +151,7 @@ window.SITE_DATA = {
       id: "news-7",
       category: "LIVE",
       date: "02 OTT 2022",
-      image: "./assets/news/7.webp",
+      image: "./assets/news/2022-10-02-magenta9.webp",
       title: "MAGENTA#9 AL TEATRO DEHON DI BOLOGNA",
       text: [
         "I Magenta#9 presentano uno spettacolo teatrale unico in occasione del quale pubblicheranno ufficialmente il loro primo album \"Ceffi della Bolognina\". All'evento saranno presenti ospiti d'eccezione e sarà possibile acquistare il disco fisico in edizione limitata! Lo spettacolo comprenderà musica, danza e arti visive.",
@@ -151,7 +165,7 @@ window.SITE_DATA = {
       id: "news-8",
       category: "LIVE",
       date: "02 OTT 2022",
-      image: "./assets/news/8.webp",
+      image: "./assets/news/2022-10-02-venere.webp",
       title: "\"ABBRACCIO ETERNO\" IL PRIMO SINGOLO DI VENERE AL TEATRO DEHON",
       text: [
         "La giovanissima Venere pubblicherà ufficialmente il suo primo singolo \"Abbraccio eterno\" il 2 ottobre 2022 al Teatro Dehon, come ospite speciale della serata dei Magenta#9."
